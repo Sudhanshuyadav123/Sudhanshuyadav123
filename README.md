@@ -22,7 +22,7 @@
 
 - 🎓 Final Year B.Tech Student at **Rajkiya Engineering College, Mirzapur (AKTU)**
 - 💻 Full Stack Web Developer
-- 🌱 Currently learning **Java** and **Backend Development**
+- 🌱 Currently learning **C++** and **Backend Development**
 - 🚀 Building projects with **React, Node.js, Express.js & MongoDB**
 - 🎯 Goal: Software Development Engineer
 
