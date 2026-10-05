@@ -5,7 +5,7 @@
 <p align="center">
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=0EA5E9&lines=Full+Stack+Developer;MERN+Stack+Developer;Learning+Java+%26+Backend;Always+Learning+New+Things+%F0%9F%9A%80"
+    src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=0EA5E9&lines=Full+Stack+Developer;MERN+Stack+Developer;Learning+Cpp+%26+Backend;Always+Learning+New+Things+%F0%9F%9A%80"
     alt="Typing SVG"
   />
 </p>
@@ -56,7 +56,7 @@
 
 # 📚 Currently Learning
 
-- Java
+- C++
 - Backend Development
 - REST APIs
 - Authentication
