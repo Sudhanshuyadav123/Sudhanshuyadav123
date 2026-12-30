@@ -81,7 +81,7 @@
 # 🎯 2026 Goals
 
 - Master MERN Stack
-- Become Strong in Java
+- Become Strong in AI ML
 - Build 15+ Projects
 - Improve DSA
 - Crack a Software Developer Internship
